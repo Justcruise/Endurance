@@ -1,0 +1,6 @@
+{
+  "name": "Radiance — Editorial Portrait Anthology",
+  "description": "An interactive editorial portrait website featuring custom-cropped photography as a living ambient backdrop, kinetic depth gallery, color-grade studio, and fullscreen lightbox.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
